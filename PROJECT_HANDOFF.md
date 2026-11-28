@@ -1398,3 +1398,10 @@ Final model v2 documented in `FINAL_REPORT.md`, `README.md`, `CLAUDE.md`, and it
 (`ml/artifacts/final_model_v2/cALorie_final_presentation.pptx`, built by `ml/scripts/build_final_deck.js`,
 visually checked by rendering in Keynote) are in `ml/artifacts/final_model_v2/`. The web page loads v2 and its
 caption states the v2 numbers. No experiments are in progress; both locked long-video tests are spent.
+
+## 2026-11-29 — Notebook 49 repinned for the republished repository
+
+- The five fold notebooks now pin commit `e84a3ce` with the current input checksums (`ml/scripts/repin_notebook49.py`).
+  Training code, folds, seed, and the rules in `ml/data/improvement_cv_v1/PLAN.md` are unchanged.
+- Checked: fold 0 dry run on the Mac GPU with local inputs ran to the end (not a result). Not run on Colab. Folds 1-4 were not dry-run.
+- Notebook 50 still pins the old history and needs the same treatment before use.
