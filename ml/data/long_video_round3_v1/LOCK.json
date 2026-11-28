@@ -1,0 +1,14 @@
+{
+  "locked_on": "2026-11-02",
+  "status": "locked_test_set",
+  "rules": "Never train, calibrate, choose thresholds or decoders, or relabel from predictions. Two test videos: any score is informational only.",
+  "annotations": {
+    "WopbPBumelc.csv": "1e244b8b028e74206dbdc17ac907cb181bac2bf6de95d37633f0183aca61d8fd",
+    "dVtAnYQynbU.csv": "679f6bb363d08c105d19627adf43ed9dffeab665b3ce8d6eecbc56838bdd08b1"
+  },
+  "evidence": {
+    "WopbPBumelc": "190d730f559a79953161bbe8d289adce84181c3c4377a6c73af181c8af1dab28",
+    "dVtAnYQynbU": "8e8ca7d2bcfbdf3be5e598338fd9fc73f014a0a42bcee3611096654357bb450c"
+  },
+  "second_review": "second_review_sample_v1.csv"
+}

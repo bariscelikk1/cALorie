@@ -1,0 +1,30 @@
+{
+  "locked_on": "2026-10-27",
+  "status": "locked_test_set",
+  "rules": "Never train, calibrate, choose thresholds or decoders, or relabel from predictions. Log every evaluation in PLAN.md.",
+  "annotations": {
+    "82SSypK-pao.csv": "1df5050335aa133e77876eb9176f515aac13d867b09211dc17a01789cc66098e",
+    "9vXCA2i982Q.csv": "eb459a3f231207e1eef129efadcd60060043aaa3c56b77bebc973041dfa781c9",
+    "Acy3T5ikjAE.csv": "2b3cd6fa47a7e041e61b27bf4419d9de806ae1ef9b1f71f4255707f8a546337b",
+    "DlemEQnOvnM.csv": "ce26d33a510a64ad7ee29dbbd4895e42f2ce4f93da5fdc62ca4ef653c9f142f2",
+    "LlUU6ZscVYk.csv": "7aa2aba708b3dfb2dba2d5fd971407498c47fec16bec7024021dacc3b7ebb046",
+    "fWT-_jx41Jc.csv": "b418f3b98a67d0c48391a7a3d7fe7dca9d51b95d1a9246095d80d379ed227e7b",
+    "q_vXOV1BmIQ.csv": "62fb57145c8be234e9dc5f5b66719d29c19d20bac8f2ee123c8d267b480236bc",
+    "v0aPyBQMgIE.csv": "f3d198f221b4238761f4392f328ecb6325957e584c516bd78d66ce87e358b68a"
+  },
+  "evidence": {
+    "long_video_test_v1_82SSypK-pao.zip": "a74a16b714cd99cae68a2eb4c8beeb87451ef4f8de8c51fa4312c51e03ca1767",
+    "long_video_test_v1_9vXCA2i982Q.zip": "df83454b99976e7623114f943964599372804389f7a874b3598d2038ae4da5fa",
+    "long_video_test_v1_Acy3T5ikjAE.zip": "32256d20085e340b401c64f05003412835ae904f31868febd7575369ffda287f",
+    "long_video_test_v1_DlemEQnOvnM.zip": "83642a21bd161c68222d8046bdc1b20d37fb006732fe940b78287be2ad1c29b9",
+    "long_video_test_v1_LlUU6ZscVYk.zip": "65953d91de621a0d76760570ebb0ecb11351b515bf4fd5e0c004f738264f7ec6",
+    "long_video_test_v1_fWT-_jx41Jc.zip": "62f2884cd11fa1638e03b719c1d022ccdc1b2ed662c5671dbce88ca541b89935",
+    "long_video_test_v1_q_vXOV1BmIQ.zip": "0b2af7bc0e75f5c403528414f65bc967f7cdf38401df713bf1ae984e7e7a9be6",
+    "long_video_test_v1_v0aPyBQMgIE.zip": "ae83b6149a7b0bbb82f20a17c29d9610730b6a1f7b10f4cb79792e177b38d833"
+  },
+  "second_review": {
+    "sample": "second_review_sample_v1.csv",
+    "result": "44 of 44 correct (user)",
+    "flagged_rows_adjudicated": 58
+  }
+}

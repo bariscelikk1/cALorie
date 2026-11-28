@@ -1,0 +1,26 @@
+{
+  "locked_on": "2026-10-28",
+  "status": "locked_test_set",
+  "rules": "Never train, calibrate, choose thresholds or decoders, or relabel from predictions. Scored once by Notebook 47; log every evaluation in PLAN.md.",
+  "annotations": {
+    "7bD2iKKNoCE.csv": "e7620b9ebf5c81c2c4bfb702448581137ca3a053342ef3084764fcf37dbfc32b",
+    "K59aLtJH0ok.csv": "46120bd736fe96b31a3e8dcc68426276a621ac2584f7faf5fc5fe8e924aad823",
+    "YEG6y9r-ELM.csv": "3c79203e60253843d3f22aeae0cbecde78ca4d0855b385de5f1f0d411e188504",
+    "cv10-qXYE1U.csv": "64b9be53ec45092bc2b4bd038d2fd905078fcb8f09098d107534197fb244857e",
+    "lMhDB_naNBY.csv": "474df6eb444b4c81527e68c8992626a0e70704b92b4fdde9193b7d0e04b2b637",
+    "o3xDawAnb-M.csv": "344fefaddcc783831981f700f96b646ae6b4201fcbc2d13eb1e956f06e260d94"
+  },
+  "evidence": {
+    "7bD2iKKNoCE": "ac6c3f0ab43dffc8c0ecc5ac36f9952110d3e519e74ba76fbebc75c3a96300d5",
+    "K59aLtJH0ok": "5878811fed213073c4d44d46d5f773468de0afab219bf121412dcb289550b1d5",
+    "YEG6y9r-ELM": "44cfc98fcffcbfc49843e7f5faac76ff3747062b3421a118bc4860180ceedf2a",
+    "cv10-qXYE1U": "d898174f16e8a8b6f6cb3dc8fe2936b4d93e805c34bb8e8aa9c9857be018e241",
+    "lMhDB_naNBY": "af00c298c4ebfec81983d4efa1367be7bbcd7f02086ee98a20a6cf0905f23857",
+    "o3xDawAnb-M": "55714ad4834a0d044fbc16f18c2c60e0dc006c044208207fb0920d1afffc9566"
+  },
+  "second_review": {
+    "sample": "second_review_sample_v1.csv",
+    "result": "71 of 71 correct (user)",
+    "flagged_rows_adjudicated": 43
+  }
+}
