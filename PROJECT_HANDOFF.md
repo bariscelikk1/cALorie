@@ -1405,3 +1405,9 @@ caption states the v2 numbers. No experiments are in progress; both locked long-
   Training code, folds, seed, and the rules in `ml/data/improvement_cv_v1/PLAN.md` are unchanged.
 - Checked: fold 0 dry run on the Mac GPU with local inputs ran to the end (not a result). Not run on Colab. Folds 1-4 were not dry-run.
 - Notebook 50 still pins the old history and needs the same treatment before use.
+
+## 2026-11-29 — Notebook 49 returned and scored
+
+Five-fold cross-validation over 44 long videos: baseline 53.1% Macro F1; Viterbi decoding 57.0% and asymmetric Viterbi 57.5%
+pass the predeclared rules; two-threshold variants and the energy gate fail. Development evidence only; final model v2 unchanged.
+Details: `ml/artifacts/improvement_cv_v1/README.md`.

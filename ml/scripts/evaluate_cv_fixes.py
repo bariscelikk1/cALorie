@@ -128,7 +128,7 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     runs = {}
     for p in sorted(args.scores.glob("*.npz")):
-        run, vid = p.stem.rsplit("_", 1)
+        run, vid = p.stem[:-12], p.stem[-11:]  # video IDs are 11 characters and may contain "_"
         runs.setdefault(run, {})[vid] = p
     methods = ["baseline", "E1_hysteresis", "E1_percentile", "E2_viterbi", "E1E2_viterbi_asym"]
     results, aucs = [], []
