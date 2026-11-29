@@ -36,10 +36,17 @@ def main():
     data = root / "ml/data/new_classes_v1"
     bad_videos, bad_channels, bad_names = one.used_sources(root)
 
+    previous = json.loads((data / "search_snapshot.json").read_text())
+    for r in csv.DictReader((data / "candidates.csv").open()):  # everything already given a role in round 1
+        if r["role"]:
+            info = previous["infos"].get(r["video_id"], {})
+            bad_videos.add(r["video_id"])
+            bad_channels |= {c for c in (r["channel_id"], info.get("channel_id")) if c}
+            bad_names |= {n.strip().lower() for n in (r["channel"], info.get("channel")) if n}
+
     def old(h):
         return h["video_id"] in bad_videos or h["channel_id"] in bad_channels or h["channel"].strip().lower() in bad_names
 
-    previous = json.loads((data / "search_snapshot.json").read_text())
     hits = {h["video_id"]: h for h in previous["hits"]}
     for query in QUERIES:
         page = one.yt("yt-dlp", "--flat-playlist", f"ytsearch{one.PER_QUERY}:{query}") or {}
@@ -64,6 +71,7 @@ def main():
         named = [c for c, p in one.CLASSES.items() if re.search(p, text, re.I)]
         seconds = {c: sum(ch["end_time"] - ch["start_time"] for ch in info.get("chapters") or [] if re.search(p, ch.get("title") or "", re.I))
                    for c, p in one.CLASSES.items()}
+        h = {**h, "channel_id": info.get("channel_id") or h["channel_id"], "channel": info.get("channel") or h["channel"]}
         if not named or re.search(one.base.GROUP, text) or old(h):
             continue
         rows.append({**h, "classes": ";".join(named), "front_raise_chapter_s": round(seconds["front_raise"]),
