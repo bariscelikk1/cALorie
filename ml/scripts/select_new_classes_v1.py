@@ -58,7 +58,7 @@ def used_sources(root):
         if not rows:
             continue
         if path.name == "folds.csv":
-            names |= {r["channel"].strip().lower() for r in rows}
+            names |= {(r.get("channel") or "").strip().lower() for r in rows}
         elif "exclusion" in path.name or "excluded" in path.name:
             videos |= {r.get("video_id", "") for r in rows}
             channels |= {r.get("channel_id", "") for r in rows}
