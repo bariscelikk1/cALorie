@@ -54,3 +54,7 @@ Changing the web page or the presented model is the user's decision. Nothing is 
   Replacements by the fixed order, user approved the download: test `LMtyf0D_W7Q`, `ZK8gKAhHATg`; train `VSSFzNPh0LU`, `LBYFbV5FOZU`,
   `8kCSyzJrDjk`. Rejected videos keep their role in `candidates.csv`; `screening.csv` says they are out. Their evidence ZIPs stay in the
   artifact folder but are not inputs.
+- 2026-11-29 **amendment, user decision** ("Count them"), made after 5 of 11 videos were labeled and the test minutes looked short;
+  no model had been run on any of these videos and nothing was locked: one-arm and underhand-grip versions count. Added fine labels
+  `single_arm_front_raise`, `underhand_front_raise` (front_raise) and `single_arm_rear_delt_fly` (rear_delt_fly). Cross-body,
+  rotation, twist, plank, and combined movements still stay `unknown`. The same list applies to training and test.
