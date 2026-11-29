@@ -1411,3 +1411,9 @@ caption states the v2 numbers. No experiments are in progress; both locked long-
 Five-fold cross-validation over 44 long videos: baseline 53.1% Macro F1; Viterbi decoding 57.0% and asymmetric Viterbi 57.5%
 pass the predeclared rules; two-threshold variants and the energy gate fail. Development evidence only; final model v2 unchanged.
 Details: `ml/artifacts/improvement_cv_v1/README.md`.
+
+## 2026-11-29 — New classes v1: not enough footage
+
+11 new videos labeled (8 train, 3 locked test). Front raise reaches 14.9 training minutes and rear delt fly 15.8; the predeclared
+floor is 20, so no 16-class model is trained. Rule B (Viterbi decoder on v2, 3 locked videos) is still unrun.
+Details: `ml/data/new_classes_v1/PLAN.md`.

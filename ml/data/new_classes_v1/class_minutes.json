@@ -1,0 +1,26 @@
+{
+  "front_raise_test": {
+    "minutes": 4.6,
+    "videos": 3
+  },
+  "front_raise_train": {
+    "minutes": 14.9,
+    "videos": 12
+  },
+  "rear_delt_fly_test": {
+    "minutes": 1.8,
+    "videos": 2
+  },
+  "rear_delt_fly_train": {
+    "minutes": 15.8,
+    "videos": 13
+  },
+  "front_raise_verdict": {
+    "trained_in_this_run": false,
+    "judged_on_test": false
+  },
+  "rear_delt_fly_verdict": {
+    "trained_in_this_run": false,
+    "judged_on_test": false
+  }
+}

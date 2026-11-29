@@ -58,3 +58,9 @@ Changing the web page or the presented model is the user's decision. Nothing is 
   no model had been run on any of these videos and nothing was locked: one-arm and underhand-grip versions count. Added fine labels
   `single_arm_front_raise`, `underhand_front_raise` (front_raise) and `single_arm_rear_delt_fly` (rear_delt_fly). Cross-body,
   rotation, twist, plank, and combined movements still stay `unknown`. The same list applies to training and test.
+- 2026-11-29 labeling finished (8 train, 3 test), test set locked (`LOCK.json`), counts in `class_minutes.json`:
+  **front_raise 14.9 training minutes, rear_delt_fly 15.8. Both are under the 20-minute floor, so both classes are dropped from this
+  run and rule A is not run.** Labels are single-pass (one still every 2-8 s, timers and on-screen names), not reviewed by a person.
+  Left `unknown` by judgment: `leaning_bent_elbow_rear_fly` and its one-arm form in `VSSFzNPh0LU` (3.3 min; reads between a fly and
+  a row); counting them would give 19.1 minutes, still under the floor. Combined and twisting movements stay `unknown`.
+  Rule B (decoder confirmation with v2) does not depend on the new classes and has not been run yet.

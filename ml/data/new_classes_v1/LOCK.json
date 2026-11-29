@@ -1,0 +1,18 @@
+{
+  "locked_on": "2026-11-29",
+  "videos": [
+    "LMtyf0D_W7Q",
+    "ZK8gKAhHATg",
+    "ksIWhKkyZBM"
+  ],
+  "annotations": {
+    "LMtyf0D_W7Q.csv": "214c142b88b4b716dd96918d2afaf74f32a21be62b1a698ec76f426df722ecf8",
+    "ZK8gKAhHATg.csv": "4b60385e802c487fe4459ab8a725bf96d44b371129b0e7e4073b0d68fab58ef8",
+    "ksIWhKkyZBM.csv": "bb5f8289c9f3db0ec5e38a1944462bb56f8472a089797e1a373ba5e6d3735e68"
+  },
+  "evidence": {
+    "LMtyf0D_W7Q": "da5af0cefaf8d420241e8c53b779a9872f631f2248530bd72777e090f7b0eac1",
+    "ZK8gKAhHATg": "8c08515c7a0f380fdf45b743225470bf52b67876e8981d46b605fd5861fbd674",
+    "ksIWhKkyZBM": "2e5e7804a73bd9d07cdccbf9a4f28bb342bf1c4c6e45eede63012efe256d9670"
+  }
+}
