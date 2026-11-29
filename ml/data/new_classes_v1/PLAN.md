@@ -80,3 +80,11 @@ Final model v2 (seed medians) on the 3 locked test videos, `ml/scripts/score_new
 Better Macro F1 in 3 of 3 videos (one, `ZK8gKAhHATg`, only barely: 30.1 -> 30.4). Limits: three videos, single-pass unreviewed
 labels, absolute scores are low, and accuracy did not improve. The presented model and web page are unchanged; switching the
 decoder is the user's decision. This test set has now been used once.
+
+## Collection round 2 (2026-11-29, user: "more data"; written before this search)
+
+Reason: both classes are under the 20-minute floor (14.9 and 15.8) and rear delt fly test time is under 3 minutes. Floor, judging
+conditions, class label lists, and rules A and B are unchanged. Same exclusions and screening as round 1, plus every channel
+already given a role. Up to 8 more training and 3 more test videos (`candidates_round2.csv`), roles fixed from listings before any
+footage is seen. The 3 existing test videos stay; their labels stay locked. New test videos are added to a new lock file before
+any 16-class model exists. Rule B is already done and is not re-run.
