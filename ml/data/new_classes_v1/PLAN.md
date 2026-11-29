@@ -90,3 +90,10 @@ footage is seen. The 3 existing test videos stay; their labels stay locked. New 
 any 16-class model exists. Rule B is already done and is not re-run.
 - Round 2 download (2026-11-29, user approved): all 11 failed; YouTube answered with a "confirm you're not a bot" check. The check
   was not worked around (no cookies). No video, pose, or label was obtained. Round 2 is stopped unless retried later.
+
+## Check: the web page's exact method (rule fixed 2026-11-30 before running)
+
+The web page averages the 3 seeds' probabilities and then runs Viterbi; rules above scored seeds one at a time. Check on the 8
+videos with role `train` here (v2 never trained on them; the 3 locked test videos are not touched). Passes if the averaged
+method's pooled Macro F1 is at least the median of the 3 single seeds (the E3 rule). The old decoder is shown for context only.
+No setting is chosen from this.
