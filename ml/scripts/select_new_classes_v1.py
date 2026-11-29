@@ -137,7 +137,7 @@ def main():
     print(f"eligible videos {len(rows)}, channels {len({r['channel_id'] for r in rows})}, naming both {len(both)}")
     for role in ("test", "train"):
         print("---", role)
-        for r in (x for x in both + rest if x["role"] == role):
+        for r in sorted((x for x in rows if x["role"] == role), key=lambda x: x["video_id"]):
             print(f"{r['video_id']} {int(r['duration_s']) // 60:>2} min | front {r['front_raise_chapter_s']:>4}s rear {r['rear_delt_fly_chapter_s']:>4}s | "
                   f"{r['classes']} | {r['channel'][:24]} | {r['title'][:60]}")
 
