@@ -1,0 +1,12 @@
+video_id,verdict,reason,screened_by,screened_on
+0ByjTYsq2Hw,keep,"one performer, fixed home camera, on-screen timer, continuous dumbbell workout; talking intro",claude_visual_screen_1_per_20s,2026-11-29
+4qYsPxnDwS0,keep,"one performer, continuous workout; frequent angle and zoom cuts (label cuts as transition where motion is not visible)",claude_visual_screen_1_per_20s,2026-11-29
+inZOQKWG58E,keep,"one performer, fixed home camera, timer and next-exercise cards, continuous",claude_visual_screen_1_per_20s,2026-11-29
+lmxmlao4Pdg,keep,"one performer, seated dumbbell workout with timer; alternates front and side camera views; talking intro",claude_visual_screen_1_per_20s,2026-11-29
+uzK7EceWSAE,keep,"one performer, fixed camera, timer and exercise cards, continuous shoulder circuit",claude_visual_screen_1_per_20s,2026-11-29
+8cnL67zUqyk,reject,"edited montage: muscle graphics, text effects, many angle cuts (edited cuts)",claude_visual_screen_1_per_20s,2026-11-29
+XjL57Tb74pU,reject,animated anatomy figure beside a small stock clip (animated),claude_visual_screen_1_per_20s,2026-11-29
+yCF6DYTTSXs,reject,two performers throughout (several people),claude_visual_screen_1_per_20s,2026-11-29
+ksIWhKkyZBM,keep,"one performer, fixed garage-gym camera, timer and exercise cards, continuous",claude_visual_screen_1_per_20s,2026-11-29
+MDoTKCuLZcQ,reject,computer-generated performer and studio (animated),claude_visual_screen_1_per_20s,2026-11-29
+lQ1fxbs-knw,reject,"gym vlog: mostly talking to camera, many cuts, other people (mostly talking / edited cuts)",claude_visual_screen_1_per_20s,2026-11-29
