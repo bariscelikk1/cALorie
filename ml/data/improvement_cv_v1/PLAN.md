@@ -70,3 +70,25 @@ Both are scored on the same held-out videos with the old decoder (mean gate scor
 
 One seed per fold, so a gain under about 2-3 points cannot be told apart from seed noise; the rule is deliberately not looser. If it fails,
 we keep the small model and say that size did not help. The video-bootstrap interval is reported, not judged.
+
+## E7: second-stage temporal model on saved scores, rule fixed 2026-11-30 before any run
+
+Change: a small two-stage dilated TCN (MS-TCN style) reads each video's saved out-of-fold window scores (14 class probabilities and
+3 gate probabilities per window) and outputs one of the 15 labels per window. No smoothing or Viterbi after it.
+
+Fixed now, nothing tuned: 2 stages, 6 residual layers each (dilations 1 to 32), 32 channels, dropout 0.3; one video per step;
+cross-entropy on both stages plus 0.15 x truncated smoothing loss; Adam, learning rate 0.001; 40 epochs; last epoch used;
+seeds 42, 137, 2026, seed medians. Same 5 folds: train on 4, predict the 5th.
+
+Control: Viterbi with the frozen settings (switch cost 8, extra entry cost 3), the decoder the web page uses, on the same scores.
+Pass only if all hold, pooled over the 44 videos:
+
+1. Macro F1 at least +2 points over the control.
+2. Mean recall of the weak classes (as in E5) not worse than 3 points.
+3. Exercise time called `unknown` not worse than 3 points.
+4. Rest/transition time called `unknown` not worse than 5 points.
+5. Better Macro F1 than the control in at least 60% of videos.
+
+Limit known beforehand: the stage-two training videos were scored by first-stage models that had seen the held-out video
+(ordinary stacking). The held-out video is never seen by the second stage, and its own scores are out-of-fold. A pass would still
+need a new locked test before any change to the web page. The video-bootstrap interval is reported, not judged.
