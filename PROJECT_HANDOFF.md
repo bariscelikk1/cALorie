@@ -1417,3 +1417,8 @@ Details: `ml/artifacts/improvement_cv_v1/README.md`.
 11 new videos labeled (8 train, 3 locked test). Front raise reaches 14.9 training minutes and rear delt fly 15.8; the predeclared
 floor is 20, so no 16-class model is trained. Rule B (Viterbi decoder on v2, 3 locked videos) is still unrun.
 Details: `ml/data/new_classes_v1/PLAN.md`.
+
+## 2026-11-29 — Viterbi decoder confirmed on 3 locked videos
+
+Rule B passes: v2 goes from 27.8% to 30.8% smoothed Macro F1, exercise called unknown 48.1% to 36.3%; accuracy unchanged
+(69.6% to 69.4%). Small, unreviewed test set. Details in `ml/data/new_classes_v1/PLAN.md`.

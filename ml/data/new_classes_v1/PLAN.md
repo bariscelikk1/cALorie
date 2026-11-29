@@ -64,3 +64,19 @@ Changing the web page or the presented model is the user's decision. Nothing is 
   Left `unknown` by judgment: `leaning_bent_elbow_rear_fly` and its one-arm form in `VSSFzNPh0LU` (3.3 min; reads between a fly and
   a row); counting them would give 19.1 minutes, still under the floor. Combined and twisting movements stay `unknown`.
   Rule B (decoder confirmation with v2) does not depend on the new classes and has not been run yet.
+
+## Result: rule B passes (2026-11-29, scored once)
+
+Final model v2 (seed medians) on the 3 locked test videos, `ml/scripts/score_new_classes_rule_b.py`.
+
+| | Old decoder | Viterbi (frozen settings) |
+| --- | ---: | ---: |
+| Smoothed Macro F1 (15 labels) | 27.8% | 30.8% (+3.0) |
+| Accuracy | 69.6% | 69.4% |
+| Block F1 | 40.6% | 49.2% |
+| Exercise called unknown | 48.1% | 36.3% |
+| Rest called unknown | 93.5% | 91.6% |
+
+Better Macro F1 in 3 of 3 videos (one, `ZK8gKAhHATg`, only barely: 30.1 -> 30.4). Limits: three videos, single-pass unreviewed
+labels, absolute scores are low, and accuracy did not improve. The presented model and web page are unchanged; switching the
+decoder is the user's decision. This test set has now been used once.

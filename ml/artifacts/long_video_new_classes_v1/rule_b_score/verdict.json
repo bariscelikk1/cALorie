@@ -1,0 +1,40 @@
+{
+  "rule": "B",
+  "passes": true,
+  "criteria": {
+    "macro_f1_gain_at_least_2pp": true,
+    "exercise_called_unknown_down_at_least_5pp": true,
+    "rest_called_unknown_not_worse_than_5pp": true,
+    "better_in_at_least_two_thirds_of_videos": true
+  },
+  "old_decoder": {
+    "macro_f1": 0.2782766866012599,
+    "accuracy": 0.6956353804557744,
+    "block_f1": 0.40567566057762133,
+    "supported_called_unknown": 0.4811387900355872,
+    "downtime_called_unknown": 0.9350018677624207
+  },
+  "viterbi": {
+    "macro_f1": 0.3084337657762946,
+    "accuracy": 0.6944766319042102,
+    "block_f1": 0.4921869760579438,
+    "supported_called_unknown": 0.36298932384341637,
+    "downtime_called_unknown": 0.9155771385879716
+  },
+  "per_video_macro_f1": {
+    "LMtyf0D_W7Q": {
+      "baseline": 0.26007888780800476,
+      "E1E2_viterbi_asym": 0.29541843820451535
+    },
+    "ZK8gKAhHATg": {
+      "baseline": 0.30139463864416643,
+      "E1E2_viterbi_asym": 0.3042391509969702
+    },
+    "ksIWhKkyZBM": {
+      "baseline": 0.12433359387612548,
+      "E1E2_viterbi_asym": 0.15071200044746483
+    }
+  },
+  "videos_better": 3,
+  "videos": 3
+}
