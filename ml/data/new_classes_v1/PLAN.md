@@ -88,3 +88,5 @@ conditions, class label lists, and rules A and B are unchanged. Same exclusions 
 already given a role. Up to 8 more training and 3 more test videos (`candidates_round2.csv`), roles fixed from listings before any
 footage is seen. The 3 existing test videos stay; their labels stay locked. New test videos are added to a new lock file before
 any 16-class model exists. Rule B is already done and is not re-run.
+- Round 2 download (2026-11-29, user approved): all 11 failed; YouTube answered with a "confirm you're not a bot" check. The check
+  was not worked around (no cookies). No video, pose, or label was obtained. Round 2 is stopped unless retried later.
