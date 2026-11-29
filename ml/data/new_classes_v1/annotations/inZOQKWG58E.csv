@@ -1,0 +1,24 @@
+video_id,video_file,start_s,end_s,start_time,end_time,segment_type,fine_label,current_tcn_label,split,use_for_training,annotation_source,boundary_precision_s,notes,annotation_confidence,review_status,reviewer,needs_second_review
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),0.0,5.0,00:00.0,00:05.0,intro,intro,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),5.0,55.0,00:05.0,00:55.0,exercise,curl_to_shoulder_press,unknown,train,true,claude_visual_overview_6s,3.0,compound,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),55.0,68.0,00:55.0,01:08.0,rest,rest,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),68.0,120.0,01:08.0,02:00.0,exercise,bent_over_reverse_fly,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),120.0,133.0,02:00.0,02:13.0,rest,rest,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),133.0,181.0,02:13.0,03:01.0,exercise,dumbbell_lateral_raise,lateral_raise,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),181.0,195.0,03:01.0,03:15.0,rest,rest,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),195.0,247.0,03:15.0,04:07.0,exercise,dumbbell_front_raise,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),247.0,257.0,04:07.0,04:17.0,rest,rest,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),257.0,309.0,04:17.0,05:09.0,exercise,single_arm_shoulder_press,shoulder_press,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),309.0,321.0,05:09.0,05:21.0,rest,rest,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),321.0,369.0,05:21.0,06:09.0,exercise,single_arm_shoulder_press,shoulder_press,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),369.0,382.0,06:09.0,06:22.0,rest,rest,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),382.0,429.0,06:22.0,07:09.0,exercise,alternating_shoulder_press,shoulder_press,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),429.0,442.0,07:09.0,07:22.0,rest,rest,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),442.0,494.0,07:22.0,08:14.0,exercise,front_raise_with_rotation,unknown,train,true,claude_visual_overview_6s,3.0,combined raise and twist,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),494.0,503.0,08:14.0,08:23.0,rest,rest,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),503.0,554.0,08:23.0,09:14.0,exercise,bent_over_row,dumbbell_row,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),554.0,568.0,09:14.0,09:28.0,rest,rest,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),568.0,615.0,09:28.0,10:15.0,exercise,around_the_world_raise,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),615.0,629.0,10:15.0,10:29.0,rest,rest,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),629.0,705.0,10:29.0,11:45.0,exercise,knee_push_up,push_up,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
+inZOQKWG58E,inZOQKWG58E.mp4 (deleted after pose extraction),705.0,711.4,11:45.0,11:51.4,outro,outro,unknown,train,true,claude_visual_overview_6s,3.0,,medium,reviewed,claude_visual,false
