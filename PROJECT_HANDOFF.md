@@ -1422,3 +1422,10 @@ Details: `ml/data/new_classes_v1/PLAN.md`.
 
 Rule B passes: v2 goes from 27.8% to 30.8% smoothed Macro F1, exercise called unknown 48.1% to 36.3%; accuracy unchanged
 (69.6% to 69.4%). Small, unreviewed test set. Details in `ml/data/new_classes_v1/PLAN.md`.
+
+## 2026-11-29 — Local web page now uses the Viterbi decoder (user decision)
+
+`ml/app/calorie_pipeline.py` decodes with the frozen Viterbi settings instead of the 9-window vote; model v2 is unchanged.
+Checked: runs on stored pose from one video, runs end to end on a generated clip, and the page loads. Not checked: an upload of a
+real workout through the page. The app averages the three seeds before decoding; that exact variant was not scored (the tests used
+each seed separately). Existing issue, same with the old decoder: a video with no person is labeled `deadlift`; the page only warns.

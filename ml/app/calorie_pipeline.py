@@ -2,9 +2,10 @@
 """cALorie pipeline: video in, exercise timeline out.
 
 Steps: ffmpeg normalizes to 15 FPS / 360p -> MediaPipe pose (17 keypoints, same
-normalization as the training data) -> final model (Notebook 46, three seeds
-averaged) -> dense windows every 8 frames -> gate threshold 0.65 -> smoothed
-decoder -> segments. Nothing is uploaded anywhere; the video stays local.
+normalization as the training data) -> final model v2 (Notebook 47, three seeds
+averaged) -> dense windows every 8 frames -> Viterbi decoder (settings frozen
+from ml/data/improvement_cv_v1, confirmed in ml/data/new_classes_v1) -> segments.
+Nothing is uploaded anywhere; the video stays local.
 
 Usage: python calorie_pipeline.py VIDEO [--out timeline.csv] [--device cpu|mps]
 """
@@ -28,8 +29,9 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "ml/scripts"))
-from score_long_video_test_v1 import (SUPPORTED, STREAMS, STEP, THRESHOLD, WINDOW, SmallTCN, features, load,  # noqa: E402
-                                      run_bounds, smooth, stream)
+from evaluate_cv_fixes import viterbi  # noqa: E402
+from score_long_video_test_v1 import (SUPPORTED, STREAMS, STEP, WINDOW, SmallTCN, features, load,  # noqa: E402
+                                      run_bounds, stream)
 
 FPS = 15
 KEEP_17 = [0, 2, 5, 7, 8, 11, 12, 13, 14, 15, 16, 23, 24, 25, 26, 27, 28]
@@ -37,6 +39,8 @@ LEFT_SHOULDER, RIGHT_SHOULDER, LEFT_HIP, RIGHT_HIP = 5, 6, 11, 12
 MODEL_URL = "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/latest/pose_landmarker_full.task"
 MODEL_DIR = ROOT / "ml/artifacts/final_model_v2/models"  # v1 (Notebook 46) is ml/artifacts/final_model_v1
 SEEDS = (42, 137, 2026)
+# Viterbi switch costs: switch cost 8 split in two, plus 3 extra to enter an exercise. Frozen; do not tune on test videos.
+COST_IN, COST_OUT = 7.0, 4.0
 
 
 def pose_model_path() -> Path:
@@ -110,9 +114,9 @@ def load_final_model(device):
 
 
 def predict_windows(pose: np.ndarray, models, device, batch: int = 256):
-    """Per-window label and gate score; the three seeds' probabilities are averaged."""
+    """Per-window class probabilities and gate score; the three seeds' probabilities are averaged."""
     centers = np.arange(0, len(pose), STEP)
-    labels, scores = [], []
+    probs, scores = [], []
     with torch.no_grad():
         for i in range(0, len(centers), batch):
             idx = [np.clip(np.arange(c - WINDOW // 2, c + WINDOW // 2), 0, len(pose) - 1) for c in centers[i:i + batch]]
@@ -121,15 +125,15 @@ def predict_windows(pose: np.ndarray, models, device, batch: int = 256):
             streams = {s: torch.from_numpy(np.stack([stream(w, s) for w in wins]).transpose(0, 2, 1).astype(np.float32)).to(device) for s in STREAMS}
             cls_p = np.mean([cls(x).softmax(1).cpu().numpy() for cls, _ in models], axis=0)
             gate_p = np.mean([np.mean([g[s](streams[s]).softmax(1)[:, 1].cpu().numpy() for s in STREAMS], axis=0) for _, g in models], axis=0)
-            labels += [SUPPORTED[c] if gs >= THRESHOLD else "unknown" for c, gs in zip(cls_p.argmax(1), gate_p)]
+            probs.append(cls_p)
             scores += list(gate_p)
-    return centers / FPS, np.array(labels, dtype=object), np.array(scores)
+    return centers / FPS, np.concatenate(probs), np.array(scores)
 
 
 def timeline(pose: np.ndarray, device="cpu", models=None) -> pd.DataFrame:
     models = models or load_final_model(torch.device(device))
-    times, raw, _ = predict_windows(pose, models, torch.device(device))
-    smoothed = smooth(raw.copy())
+    times, probs, gate = predict_windows(pose, models, torch.device(device))
+    smoothed = viterbi(probs, gate, COST_IN, COST_OUT)
     duration = len(pose) / FPS
     rows = []
     for s, e in run_bounds(smoothed):

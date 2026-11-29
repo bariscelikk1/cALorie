@@ -162,6 +162,7 @@ with st.expander("All segments"):
 st.download_button("Download timeline (CSV)", table.to_csv(index=False), "timeline.csv", "text/csv")
 
 with st.expander("How accurate is this?"):
-    st.write("Research prototype. On 6 unseen full workouts it scores 43.5% Macro F1; about 30% of real exercise time is still missed and "
-             "dumbbell row is weak. Reps are shown only for the five exercises where the counter was checked (about 68% of RepCount test clips "
+    st.write("Research prototype. The model scored 43.5% Macro F1 on 6 unseen full workouts with the older timeline method. This page "
+             "now uses a newer one (Viterbi): on 3 other unseen workouts it raised Macro F1 from 27.8% to 30.8% with the same accuracy. "
+             "A lot of real exercise time is still missed.  Reps are shown only for the five exercises where the counter was checked (about 68% of RepCount test clips "
              "were within one rep). Calories use one fixed MET value per exercise with a ±35% range and were not validated. See FINAL_REPORT.md.")
