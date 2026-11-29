@@ -1,0 +1,76 @@
+{
+  "passes": true,
+  "single_seed_median_macro_f1": 0.34367472571492336,
+  "videos": 8,
+  "scores": {
+    "app_average": {
+      "macro_f1": 0.3815950425157425,
+      "accuracy": 0.8085166384658771,
+      "block_f1": 0.586764705882353,
+      "supported_called_unknown": 0.16419612314709237,
+      "downtime_called_unknown": 0.8528240989779451
+    },
+    "seed42": {
+      "macro_f1": 0.3804681187476878,
+      "accuracy": 0.7944162436548223,
+      "block_f1": 0.549671247547602,
+      "supported_called_unknown": 0.18814139110604333,
+      "downtime_called_unknown": 0.8322754168908015
+    },
+    "seed137": {
+      "macro_f1": 0.34367472571492336,
+      "accuracy": 0.7672024816694868,
+      "block_f1": 0.47066057616560714,
+      "supported_called_unknown": 0.24724439376662866,
+      "downtime_called_unknown": 0.8238838084991931
+    },
+    "seed2026": {
+      "macro_f1": 0.332782847908426,
+      "accuracy": 0.7746286896033089,
+      "block_f1": 0.4704576416625752,
+      "supported_called_unknown": 0.16039528696313188,
+      "downtime_called_unknown": 0.8051640667025283
+    },
+    "old_decoder_average": {
+      "macro_f1": 0.3683364140821477,
+      "accuracy": 0.8030174844895657,
+      "block_f1": 0.4079342966420949,
+      "supported_called_unknown": 0.23242113264918282,
+      "downtime_called_unknown": 0.8587412587412587
+    }
+  },
+  "page_summary_per_video": {
+    "0ByjTYsq2Hw": {
+      "exercises": 6,
+      "kcal": 75.0
+    },
+    "4qYsPxnDwS0": {
+      "exercises": 4,
+      "kcal": 53.0
+    },
+    "8kCSyzJrDjk": {
+      "exercises": 4,
+      "kcal": 35.0
+    },
+    "LBYFbV5FOZU": {
+      "exercises": 7,
+      "kcal": 75.0
+    },
+    "VSSFzNPh0LU": {
+      "exercises": 6,
+      "kcal": 56.0
+    },
+    "inZOQKWG58E": {
+      "exercises": 5,
+      "kcal": 34.0
+    },
+    "lmxmlao4Pdg": {
+      "exercises": 4,
+      "kcal": 23.0
+    },
+    "uzK7EceWSAE": {
+      "exercises": 3,
+      "kcal": 34.0
+    }
+  }
+}

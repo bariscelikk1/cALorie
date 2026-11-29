@@ -97,3 +97,8 @@ The web page averages the 3 seeds' probabilities and then runs Viterbi; rules ab
 videos with role `train` here (v2 never trained on them; the 3 locked test videos are not touched). Passes if the averaged
 method's pooled Macro F1 is at least the median of the 3 single seeds (the E3 rule). The old decoder is shown for context only.
 No setting is chosen from this.
+
+Result (2026-11-30): PASS. `ml/artifacts/long_video_new_classes_v1/app_method_check/verdict.json`. Averaged method Macro F1 38.2%
+against single-seed median 34.4% (seeds 38.0, 34.4, 33.3); exercise called unknown 16.4%. With the old decoder on the same
+average: 36.8%. The page's rep and calorie summary ran on all 8 timelines without errors (not a check of its accuracy). These 8
+videos have single-pass unreviewed labels, and no real file upload was tested.
