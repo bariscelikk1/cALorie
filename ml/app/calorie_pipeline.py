@@ -41,6 +41,9 @@ MODEL_DIR = ROOT / "ml/artifacts/final_model_v2/models"  # v1 (Notebook 46) is m
 SEEDS = (42, 137, 2026)
 # Viterbi switch costs: switch cost 8 split in two, plus 3 extra to enter an exercise. Frozen; do not tune on test videos.
 COST_IN, COST_OUT = 7.0, 4.0
+# Below this share of frames with a detected body there is nothing to label: gaps are filled with zeros or copies, and the
+# model would still name an exercise.
+MIN_DETECTION_RATE = 0.2
 
 
 def pose_model_path() -> Path:
@@ -160,6 +163,8 @@ def main():
     args = ap.parse_args()
     table, rate = run(args.video, args.device, lambda p: print(f"pose {p:.0%}", flush=True))
     print(f"pose detected in {rate:.0%} of frames")
+    if rate < MIN_DETECTION_RATE:
+        raise SystemExit("No person found in enough of this video; no timeline written.")
     for r in table.itertuples():
         print(f"{fmt(r.start_s)} - {fmt(r.end_s)}  {r.label}")
     if args.out:

@@ -89,8 +89,11 @@ def analyze(upload):
             bar = st.progress(0.0)
             pose, rate = cp.extract_pose(path, lambda p: bar.progress(min(p, 1.0), text=f"{p:.0%} of frames  ·  {fmt(time.time() - started)} elapsed"))
             bar.progress(1.0)
-        st.write("Recognizing the exercises…")
-        table = cp.timeline(pose, device, models)
+        if rate < cp.MIN_DETECTION_RATE:
+            table = None  # no person: do not label anything
+        else:
+            st.write("Recognizing the exercises…")
+            table = cp.timeline(pose, device, models)
         status.update(label=f"Done in {fmt(time.time() - started)}", state="complete", expanded=False)
     cache[key] = (pose, rate, table)
     return cache[key]
@@ -117,6 +120,9 @@ if upload is None:
 
 pose, rate, table = analyze(upload)
 total = len(pose) / cp.FPS
+if table is None:
+    st.error(f"No person found: a body was detected in only {rate:.0%} of frames. Use a video with one person, whole body in view.")
+    st.stop()
 if rate < 0.5:
     st.warning(f"The body was found in only {rate:.0%} of frames, so results will be unreliable. Use a video with the whole body in view.")
 
