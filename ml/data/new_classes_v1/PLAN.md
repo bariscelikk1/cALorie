@@ -47,3 +47,10 @@ Applied to v2, because v2 is the model in use. The candidate is reported too, no
 
 Rule A and rule B are judged separately. A pass is evidence from a small test set and is reported with its video count.
 Changing the web page or the presented model is the user's decision. Nothing is tuned from the test result.
+
+## Log
+
+- 2026-11-29 screening (`screening.csv`): rejected `8cnL67zUqyk`, `XjL57Tb74pU`, `yCF6DYTTSXs` (train), `MDoTKCuLZcQ`, `lQ1fxbs-knw` (test).
+  Replacements by the fixed order, user approved the download: test `LMtyf0D_W7Q`, `ZK8gKAhHATg`; train `VSSFzNPh0LU`, `LBYFbV5FOZU`,
+  `8kCSyzJrDjk`. Rejected videos keep their role in `candidates.csv`; `screening.csv` says they are out. Their evidence ZIPs stay in the
+  artifact folder but are not inputs.
