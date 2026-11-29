@@ -1,0 +1,49 @@
+# New classes v1: front raise and rear delt fly (2026-11-29)
+
+Status: **rules approved by the user on 2026-11-29, before any video for this plan was searched, downloaded, or seen.**
+
+## Starting minutes (44 labeled long videos, exercise segments, single movements only)
+
+| Class | Fine labels counted | Minutes | Videos |
+| --- | --- | ---: | ---: |
+| front_raise | front_raise, front_raises, dumbbell_front_raise, alternating_front_raise | 6.8 | 6 |
+| rear_delt_fly | bent_over_reverse_fly, rear_delt_fly, dumbbell_rear_delt_fly, rear_delt_flyes, reverse_fly | 8.1 | 8 |
+
+Not counted: combined movements (for example curl into front raise), which stay `unknown`. Borderline front-raise variants
+(cross body, with rotation, with twist; 3.6 min) stay `unknown`.
+
+Target: 30 training minutes per class. A class with under 20 training minutes after collection is dropped from this run.
+
+## Test set
+
+New videos from channels not used before, locked by SHA-256 before training. A new class is judged only if the test videos hold
+at least 3 minutes of it in at least 2 videos. Test videos are scored once.
+
+## Models
+
+- Control: final model v2 (Notebook 47), which has no output for the new classes.
+- Candidate: the same recipe with 16 exercise classes, trained on all non-test long videos, seeds 42, 137, 2026. Seed medians.
+- The candidate also has more training data than v2, so a difference is not due to the new classes alone.
+
+## Rule A: add the new classes (smoothed, old decoder; all must hold)
+
+1. Each judged new class: time recall at least 50%.
+2. Each judged new class: precision at least 50%.
+3. Macro F1 over the original 15 labels (new classes counted as `unknown` in truth and prediction) not more than 2 points below v2.
+4. Mean recall of tricep_extension, lateral_raise, bicep_curl, dumbbell_row, shoulder_press, bench_press not more than 3 points below v2.
+5. Rest/transition time called `unknown` not more than 5 points worse than v2.
+
+## Rule B: confirm the Viterbi decoder (same model, same test videos; all must hold)
+
+Settings are frozen from Notebook 49: switch cost 8, extra entry cost 3.
+Applied to v2, because v2 is the model in use. The candidate is reported too, not judged.
+
+1. Macro F1 at least 2 points above the old decoder.
+2. Exercise time called `unknown` down at least 5 points.
+3. Rest/transition time called `unknown` not more than 5 points worse.
+4. Better Macro F1 in at least two thirds of the test videos.
+
+## What happens after
+
+Rule A and rule B are judged separately. A pass is evidence from a small test set and is reported with its video count.
+Changing the web page or the presented model is the user's decision. Nothing is tuned from the test result.
