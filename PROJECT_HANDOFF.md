@@ -1429,3 +1429,8 @@ Rule B passes: v2 goes from 27.8% to 30.8% smoothed Macro F1, exercise called un
 Checked: runs on stored pose from one video, runs end to end on a generated clip, and the page loads. Not checked: an upload of a
 real workout through the page. The app averages the three seeds before decoding; that exact variant was not scored (the tests used
 each seed separately). A video with a body in under 20% of frames now shows "no person found" instead of a timeline (it used to be labeled `deadlift`).
+
+## 2026-11-30: E7 second-stage model
+
+Small MS-TCN-style second stage on the saved Notebook 49 scores, rule written first: failed (Macro F1 57.5% -> 41.8% against
+frozen Viterbi). Viterbi stays; web page and final model v2 unchanged. Details in `ml/data/improvement_cv_v1/PLAN.md`.

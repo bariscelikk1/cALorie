@@ -92,3 +92,11 @@ Pass only if all hold, pooled over the 44 videos:
 Limit known beforehand: the stage-two training videos were scored by first-stage models that had seen the held-out video
 (ordinary stacking). The held-out video is never seen by the second stage, and its own scores are out-of-fold. A pass would still
 need a new locked test before any change to the web page. The video-bootstrap interval is reported, not judged.
+
+### E7 result (2026-11-30): FAIL
+
+`ml/artifacts/improvement_cv_v1/second_stage/verdict.json`. Second stage (median of 3 seeds) against frozen Viterbi: Macro F1
+57.5% -> 41.8% (95% video interval of the difference -20.1 to -7.5), weak-class recall 55.4% -> 52.1%, exercise called unknown
+36.6% -> 42.1%, better in 32% of videos. Only the rest-time rule held. It never predicted jumping jack, lat pulldown, or pull-up
+correctly (each has about 5 minutes or less, in 2 to 4 videos), and several larger classes also fell. Likely too little data to
+train a second model, but that was not tested. No settings were retried. Viterbi stays.
