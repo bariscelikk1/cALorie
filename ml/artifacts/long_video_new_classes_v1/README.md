@@ -11,3 +11,9 @@ Labels, roles, and the test lock are in `ml/data/new_classes_v1/`.
 `ml/data/new_classes_v1/PLAN.md`; verdicts in `screening.csv`, roles in `candidates_round2.csv` plus the replacements listed in PLAN.md).
 Four were rejected at screening (`GkZGLpJVC0Y`, `YxBpeOqvBWw`, `Xgmk_GYlSHw`, `DzA9iXAROCE`); their ZIPs stay here but are not inputs.
 Same boundary as round 1: pose, record and checksums only, no video and no stills. Raw video was deleted after each one.
+
+## Round 3 (2026-12-02)
+
+Eight more per-video ZIPs for front raise (6 first picks and 2 replacements, order and rule in `ml/data/new_classes_v1/PLAN.md`).
+Four were rejected at screening (`zmDG1wqj74E`, `Rom5pM3Gj8g`, `Df2lgTEd7kw`, `HePh1dLVxgA`); their ZIPs stay here but are not inputs.
+Same boundary: pose, record and checksums only, no video and no stills; raw video deleted after each one.

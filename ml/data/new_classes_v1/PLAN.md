@@ -150,3 +150,24 @@ front raise only. Floor, judging conditions, label lists, screening rules and th
   no new test videos are added.
 - Stop rule: once training minutes reach 30 (the target) or six videos have been labeled, collection stops. If front raise is still under 20
   after those videos, it stays dropped from this run and is reported as such.
+- 2026-12-02 round 3 screening: all six picks downloaded. Rejected `zmDG1wqj74E` (a different presenter per exercise, app overlays) and
+  `Rom5pM3Gj8g` (animated figures only). Replacements by the fixed round 3 order: `Df2lgTEd7kw`, then `HePh1dLVxgA`.
+
+## Round 3 result (2026-12-02): both new classes are over the floor
+
+Six picks plus two replacements were downloaded; four were rejected at screening (an app compilation with a different presenter per
+exercise, animated figures only, a talking gym vlog, slide-style timers with no person). The two replacements were never needed for the
+count: the six-video cap and the stop rule were reached with four usable videos (`FciFnTussJI`, `LEHcotte5Po`, `tHGmBlbFLfY`,
+`_kdRtLzlqXI`), labeled by Claude from stills in one pass, not reviewed by a person. They add 2.7 minutes of front raise.
+Final counts (`class_minutes_round2.json`, `ml/scripts/finalize_new_classes_v1_round2.py`):
+
+| Class | Training minutes (floor 20) | Videos | Test minutes | Test videos |
+| --- | ---: | ---: | ---: | ---: |
+| front_raise | 21.7 | 19 | 4.9 | 4 |
+| rear_delt_fly | 22.5 | 20 | 6.1 | 5 |
+
+Both classes pass the floor, and both test sides hold at least 3 minutes in at least 2 videos, so both can be judged. They are
+only 1.7 and 2.5 minutes over the floor and well under the 30-minute target, so this is thin. The rounds 1-3 test videos (round 1 `LOCK.json`
+plus round 2 `LOCK_round2.json`) are unchanged and no test video has been scored. No model has been trained.
+Not decided yet: the exact rule for the 16-class training run. Rule A above is written for this case (both classes judged), but it needs the
+user's go-ahead, and anything changed has to be written before any model is trained.

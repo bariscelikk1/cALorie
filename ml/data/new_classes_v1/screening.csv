@@ -30,3 +30,11 @@ aNOrjEiYuKU,keep,"one performer, fixed gym camera, rep counter and exercise capt
 R_FZKjzd3_E,keep,"one performer, fixed home-gym camera, red and yellow interval timer with exercise names, continuous",claude_visual_screen_1_per_8s,2026-12-02
 Ke_Dwxlp4Bw,keep,"one performer, fixed home camera with a few zoom and angle cuts, exercise captions, 10-15 reps each, continuous",claude_visual_screen_1_per_8s,2026-12-02
 lpc3tnwBReg,keep,"one performer, fixed home camera, set timers and exercise captions, continuous",claude_visual_screen_1_per_10s,2026-12-02
+zmDG1wqj74E,reject,"app-style compilation: a different presenter demonstrates each exercise, with overlays and side panels (several performers / edited cuts)",claude_visual_screen_1_per_8s,2026-12-02
+Rom5pM3Gj8g,reject,"animated anatomy figure only, no real person (animated)",claude_visual_screen_1_per_8s,2026-12-02
+FciFnTussJI,keep,"one performer, fixed outdoor camera, 45/30 timer with rest screens and picture-in-picture previews, continuous",claude_visual_screen_1_per_8s,2026-12-02
+LEHcotte5Po,keep,"one performer, fixed home camera, exercise captions, continuous",claude_visual_screen_1_per_8s,2026-12-02
+tHGmBlbFLfY,keep,"one performer, gym, timer, frequent camera zooms and angle cuts but one performer (label cuts where motion is not visible)",claude_visual_screen_1_per_8s,2026-12-02
+_kdRtLzlqXI,keep,"one performer, fixed home camera, timer and exercise names, continuous",claude_visual_screen_1_per_8s,2026-12-02
+Df2lgTEd7kw,reject,"gym vlog: lots of talking, moving camera, many cuts, partial view of the performer (mostly talking / edited cuts)",claude_visual_screen_1_per_8s,2026-12-02
+HePh1dLVxgA,reject,"slide-style timer screens only, no person (no performer; pose found in 0% of frames)",claude_visual_screen_1_per_8s,2026-12-02

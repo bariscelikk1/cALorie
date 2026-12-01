@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Round 2 of ml/data/new_classes_v1/PLAN.md: check the new labels, count class minutes over everything, lock the new test videos.
+"""Rounds 2 and 3 of ml/data/new_classes_v1/PLAN.md: check the new labels, count class minutes over everything, lock the new test videos.
 
 Roles come from candidates.csv (round 1) and candidates_round2.csv, plus the replacements recorded in PLAN.md (a rejected video is
 replaced by the next one in the fixed order). Round 1's lock (LOCK.json) must stay unchanged; the new test videos go into LOCK_round2.json.
@@ -20,7 +20,8 @@ CLASSES = {
     "front_raise": {"front_raise", "front_raises", "dumbbell_front_raise", "alternating_front_raise", "single_arm_front_raise", "underhand_front_raise"},
     "rear_delt_fly": {"bent_over_reverse_fly", "rear_delt_fly", "dumbbell_rear_delt_fly", "rear_delt_flyes", "reverse_fly", "single_arm_rear_delt_fly"},
 }
-REPLACEMENT_ROLES = {"R_FZKjzd3_E": "test", "Ke_Dwxlp4Bw": "train", "lpc3tnwBReg": "train"}  # PLAN.md, 2026-12-02
+REPLACEMENT_ROLES = {"R_FZKjzd3_E": "test", "Ke_Dwxlp4Bw": "train", "lpc3tnwBReg": "train",  # PLAN.md, 2026-12-02
+                     "Df2lgTEd7kw": "train", "HePh1dLVxgA": "train"}  # round 3 replacements, PLAN.md, 2026-12-02
 
 
 def sha(path):
@@ -28,7 +29,7 @@ def sha(path):
 
 
 roles = {}
-for name in ("candidates.csv", "candidates_round2.csv"):
+for name in ("candidates.csv", "candidates_round2.csv", "candidates_round3.csv"):
     roles.update({r["video_id"]: r["role"] for r in csv.DictReader((DATA / name).open()) if r["role"]})
 roles.update(REPLACEMENT_ROLES)
 kept = {r["video_id"]: roles[r["video_id"]] for r in csv.DictReader((DATA / "screening.csv").open()) if r["verdict"] == "keep"}

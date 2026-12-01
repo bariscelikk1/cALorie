@@ -1448,3 +1448,8 @@ Notebook 50 all-in-one now fetches the fold notebooks at a8a6f70 (pushed; online
 YouTube did not block this time. 15 new pose ZIPs (4 rejected at screening, 4 replacements), 11 labeled by Claude from stills (single pass,
 not reviewed by a person). Training minutes: front_raise 19.0 (floor 20, dropped), rear_delt_fly 21.8 (over). New test videos locked in
 `LOCK_round2.json`. Nothing trained or scored. Details in `ml/data/new_classes_v1/PLAN.md`.
+
+## 2026-12-02: collection round 3 finished (front raise)
+
+Four usable videos added. Training minutes: front_raise 21.7, rear_delt_fly 22.5; both over the 20-minute floor and both judgeable on the
+locked test videos. Nothing trained or scored; labels by Claude, not reviewed by a person. Details in `ml/data/new_classes_v1/PLAN.md`.
