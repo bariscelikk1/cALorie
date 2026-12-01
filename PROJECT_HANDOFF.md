@@ -1440,3 +1440,5 @@ frozen Viterbi). Viterbi stays; web page and final model v2 unchanged. Details i
 Notebook 50 (E6, wide TCN, rule in `ml/data/improvement_cv_v1/PLAN.md`) pointed at commits that no longer exist. `ml/scripts/repin_notebook50.py`
 moved the five fold notebooks to e84a3ce and refreshed the SHA-256 values (660 inputs checked against that commit, 0 mismatches; nothing
 else changed, training code untouched). Not run. `50_wide512_all_folds.ipynb` still has to be pointed at a pushed commit before use.
+
+Notebook 50 all-in-one now fetches the fold notebooks at a8a6f70 (pushed; online copy checked byte for byte). Still not run.
