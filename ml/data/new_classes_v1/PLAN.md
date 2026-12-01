@@ -102,3 +102,35 @@ Result (2026-11-30): PASS. `ml/artifacts/long_video_new_classes_v1/app_method_ch
 against single-seed median 34.4% (seeds 38.0, 34.4, 33.3); exercise called unknown 16.4%. With the old decoder on the same
 average: 36.8%. The page's rep and calorie summary ran on all 8 timelines without errors (not a check of its accuracy). These 8
 videos have single-pass unreviewed labels, and no real file upload was tested.
+- 2026-12-02 round 2 downloads worked this time (YouTube did not block; 11 videos, no workaround used). Screening (`screening.csv`):
+  rejected test video `GkZGLpJVC0Y` under the same rule that rejected `lQ1fxbs-knw` in round 1 (mostly talking, few reps, edited cuts).
+  Replacement by the fixed round 2 test order (most rear delt chapter time, then hash order, new channel): `R_FZKjzd3_E`.
+  The rejected video's evidence ZIP stays in the artifact folder but is not an input. Labels for round 2 are written by Claude from
+  stills in one pass (like round 1), not reviewed by a person.
+- 2026-12-02 screening: rejected train video `YxBpeOqvBWw` (two performers exercising side by side throughout; same rule as `yCF6DYTTSXs` in
+  round 1). Replacement by the fixed round 2 train order (most chapter time on the two classes, then both classes named, then hash order,
+  new channel): `DzA9iXAROCE`.
+- 2026-12-02 screening: rejected train video `Xgmk_GYlSHw` (phone vlog, mostly talking, moving camera, other people, many cuts; same rule as
+  `lQ1fxbs-knw` in round 1). Replacement by the same fixed train order: `Ke_Dwxlp4Bw`.
+- 2026-12-02 screening: rejected replacement `DzA9iXAROCE` (edited compilation of clips of different people with animations; same rule as
+  `8cnL67zUqyk` and `XjL57Tb74pU` in round 1). Next in the same fixed train order: `lpc3tnwBReg`.
+
+## Round 2 result (2026-12-02): rear delt fly passes the floor, front raise does not
+
+Eleven videos were downloaded and four were rejected at screening; four replacements followed the fixed order (the last, `lpc3tnwBReg`,
+was kept). 11 videos were labeled by Claude from stills in one pass, not reviewed by a person. Counts over all labeled videos
+(`class_minutes_round2.json`, `ml/scripts/finalize_new_classes_v1_round2.py`):
+
+| Class | Training minutes (floor 20) | Videos | Test minutes | Test videos |
+| --- | ---: | ---: | ---: | ---: |
+| front_raise | 19.0 | 16 | 4.9 | 4 |
+| rear_delt_fly | 21.8 | 19 | 6.1 | 5 |
+
+- Rear delt fly: over the floor, and the test side holds at least 3 minutes in at least 2 videos, so it can be judged.
+- Front raise: 1.0 minute under the floor. By the rule above it is dropped from this run. The floor is not changed.
+- New test videos `R_FZKjzd3_E`, `VpJuGZ_9D78`, `aNOrjEiYuKU` are locked in `LOCK_round2.json` (SHA-256 of labels and evidence ZIPs).
+  Round 1's `LOCK.json` is unchanged and still checked. No 16-class model exists yet, and no test video has been scored.
+- Labeling cautions: `bent_elbow_rear_fly`, combined movements, pulses, isometric holds, plank and floor work stay `unknown`. Some blocks had
+  no timer or captions (`yfLEfZjYZwE`, `YQxrTcdY4kc`); several of their boundaries are rough and some blocks are left unidentified.
+- Not decided yet: how rule A applies with one new class (a 15-class candidate), or whether to collect more front raise first.
+  Rule A text above assumes both classes and is unchanged; any adjustment is written before a model is trained and needs the user's decision.

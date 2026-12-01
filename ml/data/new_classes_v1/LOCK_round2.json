@@ -1,0 +1,19 @@
+{
+  "locked_on": "2026-12-02",
+  "round": 2,
+  "videos": [
+    "R_FZKjzd3_E",
+    "VpJuGZ_9D78",
+    "aNOrjEiYuKU"
+  ],
+  "annotations": {
+    "R_FZKjzd3_E.csv": "9520d501f3c7b83cc91274ede2f9723feca60d564f6549768ab2868dd2b199e6",
+    "VpJuGZ_9D78.csv": "3cb87469d52d2d6fb1369d0b3fddae9f1e9b2deb1bb68a63364dd9daa83d5863",
+    "aNOrjEiYuKU.csv": "cdf108ffad221331868b1efbab7ef80f9e4a4ad5bc9a5a94b50841564c4e06d1"
+  },
+  "evidence": {
+    "R_FZKjzd3_E": "abb70e03dd5f8fbce3e77fd23c6f6f345c43486a160d802b58f0cc8709c90785",
+    "VpJuGZ_9D78": "39c480b25d8833345c9366897b407571818e7b27f7ccbb49cf025b0c32473ea8",
+    "aNOrjEiYuKU": "69bd101e840c44fe2370a78900d3e44abdc9d89e57fcdbb7ebbfa5dc71428100"
+  }
+}

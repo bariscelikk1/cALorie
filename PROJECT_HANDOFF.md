@@ -1442,3 +1442,9 @@ moved the five fold notebooks to e84a3ce and refreshed the SHA-256 values (660 i
 else changed, training code untouched). Not run. `50_wide512_all_folds.ipynb` still has to be pointed at a pushed commit before use.
 
 Notebook 50 all-in-one now fetches the fold notebooks at a8a6f70 (pushed; online copy checked byte for byte). Still not run.
+
+## 2026-12-02: collection round 2 finished
+
+YouTube did not block this time. 15 new pose ZIPs (4 rejected at screening, 4 replacements), 11 labeled by Claude from stills (single pass,
+not reviewed by a person). Training minutes: front_raise 19.0 (floor 20, dropped), rear_delt_fly 21.8 (over). New test videos locked in
+`LOCK_round2.json`. Nothing trained or scored. Details in `ml/data/new_classes_v1/PLAN.md`.

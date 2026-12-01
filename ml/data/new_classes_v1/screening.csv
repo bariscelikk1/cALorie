@@ -15,3 +15,18 @@ ZK8gKAhHATg,keep,"one performer, fixed living-room camera, countdown timer, cont
 VSSFzNPh0LU,keep,"one performer, fixed garage-gym camera, set timers and full-screen next-exercise previews; talking intro and warm-up",claude_visual_screen_1_per_30s,2026-11-29
 LBYFbV5FOZU,keep,"one performer, fixed home camera, continuous; floor warm-up",claude_visual_screen_1_per_30s,2026-11-29
 8kCSyzJrDjk,keep,"one performer, fixed home camera, exercise captions and timer, continuous",claude_visual_screen_1_per_30s,2026-11-29
+GkZGLpJVC0Y,reject,"instructional talk-through: presenter mostly talking, a few reps per exercise, inset clips and edited cuts (mostly talking / edited cuts)",claude_visual_screen_1_per_8s,2026-12-02
+YxBpeOqvBWw,reject,"two performers exercising side by side throughout (two performers throughout)",claude_visual_screen_1_per_8s,2026-12-02
+Xgmk_GYlSHw,reject,"phone vlog: mostly talking to camera, moving camera, other people, many cuts (mostly talking / edited cuts / several people)",claude_visual_screen_1_per_8s,2026-12-02
+DzA9iXAROCE,reject,"edited compilation: clips of different people with muscle animations and overlays (edited cuts / animated / several people)",claude_visual_screen_1_per_6s,2026-12-02
+8FFNHZI9VLs,keep,"one performer, fixed home camera, on-screen timer and exercise captions, continuous",claude_visual_screen_1_per_8s,2026-12-02
+eW4QTG583j4,keep,"one performer, fixed camera, timer and up-next captions, continuous",claude_visual_screen_1_per_8s,2026-12-02
+g2V4iStVsG4,keep,"one performer, fixed camera, timer and exercise names, continuous",claude_visual_screen_1_per_8s,2026-12-02
+VpJuGZ_9D78,keep,"one performer, fixed camera, 20/10 interval timer and exercise cards, continuous",claude_visual_screen_1_per_8s,2026-12-02
+yfLEfZjYZwE,keep,"one performer, fixed home camera, no timer or captions, continuous; side-on view for several exercises",claude_visual_screen_1_per_8s,2026-12-02
+YQxrTcdY4kc,keep,"one performer, vertical phone video, fixed camera, no timer, continuous; small in frame",claude_visual_screen_1_per_8s,2026-12-02
+oJ9_K9I8ybE,keep,"one performer, fixed home camera, 40/30 timer and next-exercise cards, continuous",claude_visual_screen_1_per_8s,2026-12-02
+aNOrjEiYuKU,keep,"one performer, fixed gym camera, rep counter and exercise captions, background blurred during rests",claude_visual_screen_1_per_8s,2026-12-02
+R_FZKjzd3_E,keep,"one performer, fixed home-gym camera, red and yellow interval timer with exercise names, continuous",claude_visual_screen_1_per_8s,2026-12-02
+Ke_Dwxlp4Bw,keep,"one performer, fixed home camera with a few zoom and angle cuts, exercise captions, 10-15 reps each, continuous",claude_visual_screen_1_per_8s,2026-12-02
+lpc3tnwBReg,keep,"one performer, fixed home camera, set timers and exercise captions, continuous",claude_visual_screen_1_per_10s,2026-12-02
