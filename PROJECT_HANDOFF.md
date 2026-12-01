@@ -1434,3 +1434,9 @@ each seed separately). A video with a body in under 20% of frames now shows "no 
 
 Small MS-TCN-style second stage on the saved Notebook 49 scores, rule written first: failed (Macro F1 57.5% -> 41.8% against
 frozen Viterbi). Viterbi stays; web page and final model v2 unchanged. Details in `ml/data/improvement_cv_v1/PLAN.md`.
+
+## 2026-12-01: Notebook 50 fold notebooks repinned
+
+Notebook 50 (E6, wide TCN, rule in `ml/data/improvement_cv_v1/PLAN.md`) pointed at commits that no longer exist. `ml/scripts/repin_notebook50.py`
+moved the five fold notebooks to e84a3ce and refreshed the SHA-256 values (660 inputs checked against that commit, 0 mismatches; nothing
+else changed, training code untouched). Not run. `50_wide512_all_folds.ipynb` still has to be pointed at a pushed commit before use.
