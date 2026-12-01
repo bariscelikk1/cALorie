@@ -1,6 +1,6 @@
 video_id,video_file,start_s,end_s,start_time,end_time,segment_type,fine_label,current_tcn_label,split,use_for_training,annotation_source,boundary_precision_s,notes,annotation_confidence,review_status,reviewer,needs_second_review
 LBYFbV5FOZU,LBYFbV5FOZU.mp4 (deleted after pose extraction),0.0,64.0,00:00.0,01:04.0,intro,intro_talking,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
-LBYFbV5FOZU,LBYFbV5FOZU.mp4 (deleted after pose extraction),64.0,420.0,01:04.0,07:00.0,warmup,warmup_mobility_floor,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
+LBYFbV5FOZU,LBYFbV5FOZU.mp4 (deleted after pose extraction),64.0,420.0,01:04.0,07:00.0,transition,warmup_mobility_floor,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
 LBYFbV5FOZU,LBYFbV5FOZU.mp4 (deleted after pose extraction),420.0,476.0,07:00.0,07:56.0,rest,rest_or_setup,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
 LBYFbV5FOZU,LBYFbV5FOZU.mp4 (deleted after pose extraction),476.0,498.0,07:56.0,08:18.0,exercise,deadlift_to_curl,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
 LBYFbV5FOZU,LBYFbV5FOZU.mp4 (deleted after pose extraction),498.0,514.0,08:18.0,08:34.0,rest,rest_or_setup,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false

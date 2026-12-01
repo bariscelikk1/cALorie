@@ -1,6 +1,6 @@
 video_id,video_file,start_s,end_s,start_time,end_time,segment_type,fine_label,current_tcn_label,split,use_for_training,annotation_source,boundary_precision_s,notes,annotation_confidence,review_status,reviewer,needs_second_review
 Ke_Dwxlp4Bw,Ke_Dwxlp4Bw.mp4 (deleted after pose extraction),0.0,28.0,00:00.0,00:28.0,intro,intro_talking,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
-Ke_Dwxlp4Bw,Ke_Dwxlp4Bw.mp4 (deleted after pose extraction),28.0,185.0,00:28.0,03:05.0,warmup,warmup_mobility,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
+Ke_Dwxlp4Bw,Ke_Dwxlp4Bw.mp4 (deleted after pose extraction),28.0,185.0,00:28.0,03:05.0,transition,warmup_mobility,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
 Ke_Dwxlp4Bw,Ke_Dwxlp4Bw.mp4 (deleted after pose extraction),185.0,194.0,03:05.0,03:14.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
 Ke_Dwxlp4Bw,Ke_Dwxlp4Bw.mp4 (deleted after pose extraction),194.0,246.0,03:14.0,04:06.0,exercise,single_arm_row,dumbbell_row,train,true,claude_visual_overview_6s,8.0,"first arm, bench supported",medium,reviewed,claude_visual,false
 Ke_Dwxlp4Bw,Ke_Dwxlp4Bw.mp4 (deleted after pose extraction),246.0,254.0,04:06.0,04:14.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false

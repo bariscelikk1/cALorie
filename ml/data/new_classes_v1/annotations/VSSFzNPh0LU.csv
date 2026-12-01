@@ -1,6 +1,6 @@
 video_id,video_file,start_s,end_s,start_time,end_time,segment_type,fine_label,current_tcn_label,split,use_for_training,annotation_source,boundary_precision_s,notes,annotation_confidence,review_status,reviewer,needs_second_review
 VSSFzNPh0LU,VSSFzNPh0LU.mp4 (deleted after pose extraction),0.0,104.0,00:00.0,01:44.0,intro,intro_talking,unknown,train,true,claude_visual_overview_6s,2.0,,medium,reviewed,claude_visual,false
-VSSFzNPh0LU,VSSFzNPh0LU.mp4 (deleted after pose extraction),104.0,190.0,01:44.0,03:10.0,warmup,warmup_circles_and_stretches,unknown,train,true,claude_visual_overview_6s,2.0,,medium,reviewed,claude_visual,false
+VSSFzNPh0LU,VSSFzNPh0LU.mp4 (deleted after pose extraction),104.0,190.0,01:44.0,03:10.0,transition,warmup_circles_and_stretches,unknown,train,true,claude_visual_overview_6s,2.0,,medium,reviewed,claude_visual,false
 VSSFzNPh0LU,VSSFzNPh0LU.mp4 (deleted after pose extraction),190.0,215.0,03:10.0,03:35.0,rest,rest_with_next_set_preview,unknown,train,true,claude_visual_overview_6s,2.0,,medium,reviewed,claude_visual,false
 VSSFzNPh0LU,VSSFzNPh0LU.mp4 (deleted after pose extraction),215.0,236.0,03:35.0,03:56.0,exercise,seated_shoulder_press,shoulder_press,train,true,claude_visual_overview_6s,2.0,,medium,reviewed,claude_visual,false
 VSSFzNPh0LU,VSSFzNPh0LU.mp4 (deleted after pose extraction),236.0,296.0,03:56.0,04:56.0,rest,rest_with_next_set_preview,unknown,train,true,claude_visual_overview_6s,2.0,,medium,reviewed,claude_visual,false

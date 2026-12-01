@@ -1,6 +1,6 @@
 video_id,video_file,start_s,end_s,start_time,end_time,segment_type,fine_label,current_tcn_label,split,use_for_training,annotation_source,boundary_precision_s,notes,annotation_confidence,review_status,reviewer,needs_second_review
 lpc3tnwBReg,lpc3tnwBReg.mp4 (deleted after pose extraction),0.0,20.0,00:00.0,00:20.0,intro,intro_talking,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
-lpc3tnwBReg,lpc3tnwBReg.mp4 (deleted after pose extraction),20.0,232.0,00:20.0,03:52.0,warmup,warmup_floor_and_hinge,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
+lpc3tnwBReg,lpc3tnwBReg.mp4 (deleted after pose extraction),20.0,232.0,00:20.0,03:52.0,transition,warmup_floor_and_hinge,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
 lpc3tnwBReg,lpc3tnwBReg.mp4 (deleted after pose extraction),232.0,258.0,03:52.0,04:18.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
 lpc3tnwBReg,lpc3tnwBReg.mp4 (deleted after pose extraction),258.0,372.0,04:18.0,06:12.0,exercise,single_arm_row,dumbbell_row,train,true,claude_visual_overview_6s,8.0,"chair supported, set 1",medium,reviewed,claude_visual,false
 lpc3tnwBReg,lpc3tnwBReg.mp4 (deleted after pose extraction),372.0,392.0,06:12.0,06:32.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false

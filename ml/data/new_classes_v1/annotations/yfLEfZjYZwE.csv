@@ -1,6 +1,6 @@
 video_id,video_file,start_s,end_s,start_time,end_time,segment_type,fine_label,current_tcn_label,split,use_for_training,annotation_source,boundary_precision_s,notes,annotation_confidence,review_status,reviewer,needs_second_review
 yfLEfZjYZwE,yfLEfZjYZwE.mp4 (deleted after pose extraction),0.0,48.0,00:00.0,00:48.0,intro,intro_talking,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
-yfLEfZjYZwE,yfLEfZjYZwE.mp4 (deleted after pose extraction),48.0,116.0,00:48.0,01:56.0,warmup,warmup_arms_out_and_overhead,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
+yfLEfZjYZwE,yfLEfZjYZwE.mp4 (deleted after pose extraction),48.0,116.0,00:48.0,01:56.0,transition,warmup_arms_out_and_overhead,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
 yfLEfZjYZwE,yfLEfZjYZwE.mp4 (deleted after pose extraction),116.0,132.0,01:56.0,02:12.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false
 yfLEfZjYZwE,yfLEfZjYZwE.mp4 (deleted after pose extraction),132.0,215.0,02:12.0,03:35.0,exercise,overhead_press_lateral_lowering_combo,unknown,train,true,claude_visual_overview_6s,8.0,combined movement,medium,reviewed,claude_visual,false
 yfLEfZjYZwE,yfLEfZjYZwE.mp4 (deleted after pose extraction),215.0,266.0,03:35.0,04:26.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,8.0,,medium,reviewed,claude_visual,false

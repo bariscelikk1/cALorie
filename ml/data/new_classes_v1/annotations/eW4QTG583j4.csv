@@ -1,10 +1,10 @@
 video_id,video_file,start_s,end_s,start_time,end_time,segment_type,fine_label,current_tcn_label,split,use_for_training,annotation_source,boundary_precision_s,notes,annotation_confidence,review_status,reviewer,needs_second_review
 eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),0.0,11.0,00:00.0,00:11.0,intro,intro_talking,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
-eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),11.0,55.0,00:11.0,00:55.0,warmup,warmup_alternating_overhead,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
+eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),11.0,55.0,00:11.0,00:55.0,transition,warmup_alternating_overhead,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
 eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),55.0,70.0,00:55.0,01:10.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
-eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),70.0,115.0,01:10.0,01:55.0,warmup,warmup_alternating_circle,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
+eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),70.0,115.0,01:10.0,01:55.0,transition,warmup_alternating_circle,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
 eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),115.0,130.0,01:55.0,02:10.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
-eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),130.0,175.0,02:10.0,02:55.0,warmup,warmup_overhead_to_w_press,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
+eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),130.0,175.0,02:10.0,02:55.0,transition,warmup_overhead_to_w_press,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
 eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),175.0,190.0,02:55.0,03:10.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
 eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),190.0,235.0,03:10.0,03:55.0,exercise,dumbbell_lateral_raise,lateral_raise,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
 eW4QTG583j4,eW4QTG583j4.mp4 (deleted after pose extraction),235.0,250.0,03:55.0,04:10.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false

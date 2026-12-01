@@ -1,6 +1,6 @@
 video_id,video_file,start_s,end_s,start_time,end_time,segment_type,fine_label,current_tcn_label,split,use_for_training,annotation_source,boundary_precision_s,notes,annotation_confidence,review_status,reviewer,needs_second_review
 8FFNHZI9VLs,8FFNHZI9VLs.mp4 (deleted after pose extraction),0.0,10.0,00:00.0,00:10.0,intro,intro_talking,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
-8FFNHZI9VLs,8FFNHZI9VLs.mp4 (deleted after pose extraction),10.0,54.0,00:10.0,00:54.0,warmup,warmup_shoulder_rotations,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
+8FFNHZI9VLs,8FFNHZI9VLs.mp4 (deleted after pose extraction),10.0,54.0,00:10.0,00:54.0,transition,warmup_shoulder_rotations,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
 8FFNHZI9VLs,8FFNHZI9VLs.mp4 (deleted after pose extraction),54.0,64.0,00:54.0,01:04.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false
 8FFNHZI9VLs,8FFNHZI9VLs.mp4 (deleted after pose extraction),64.0,94.0,01:04.0,01:34.0,exercise,alt_lateral_to_shoulder_press,unknown,train,true,claude_visual_overview_6s,4.0,combined movement,medium,reviewed,claude_visual,false
 8FFNHZI9VLs,8FFNHZI9VLs.mp4 (deleted after pose extraction),94.0,109.0,01:34.0,01:49.0,transition,transition_or_setup,unknown,train,true,claude_visual_overview_6s,4.0,,medium,reviewed,claude_visual,false

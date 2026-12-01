@@ -214,3 +214,10 @@ not prove the classes are impossible with more data. A pass does not change the 
 
 **Before handoff.** Run `ml/scripts/audit_timeline_annotations.py` on the new annotation folder and report the result; build Notebook 51
 and check it with a dry run on CPU; push the commit it pins; give a direct Colab link. The T4 run takes about as long as Notebook 47's three seeds.
+
+- 2026-12-02 audit of the new labels (`audit_timeline_annotations.py`, report in `ml/data/new_classes_v1/annotation_audit.json`): 11 errors, all the
+  same vocabulary problem (`warmup` and `stretch` are not allowed segment types). Fixed: `warmup` became `transition`, `stretch` became `cooldown`
+  (9 files, 11 rows; only the segment type column changed). Both count as non-exercise time in every metric, so no score can change, and class minutes
+  are unchanged. One affected file is a locked test video, `aNOrjEiYuKU` (old SHA-256 `cdf108ff...4e06d1`); `LOCK_round2.json` was rebuilt for it before any
+  model was trained or any test video was scored. Round 1's `LOCK.json` files were not touched (checked). Audit now: 0 errors, 715 warnings
+  (all "boundary precision is coarse", which is true and is listed in the cautions above).
