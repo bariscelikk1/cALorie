@@ -134,3 +134,19 @@ was kept). 11 videos were labeled by Claude from stills in one pass, not reviewe
   no timer or captions (`yfLEfZjYZwE`, `YQxrTcdY4kc`); several of their boundaries are rough and some blocks are left unidentified.
 - Not decided yet: how rule A applies with one new class (a 15-class candidate), or whether to collect more front raise first.
   Rule A text above assumes both classes and is unchanged; any adjustment is written before a model is trained and needs the user's decision.
+
+## Collection round 3 (2026-12-02, user: "Collect more"; written before this search)
+
+Reason: front_raise has 19.0 training minutes, 1.0 under the 20-minute floor. Rear delt fly is already over (21.8), so round 3 looks for
+front raise only. Floor, judging conditions, label lists, screening rules and the ordering style are unchanged.
+
+- Metadata-only search first (`ml/scripts/select_new_classes_v1_round3.py`), with queries aimed at front raise. Same filters as rounds 1 and 2
+  (10-45 minutes, no group or partner workouts, new channels only, one video per channel). Excluded: every video already screened or given a
+  role in any round, and every channel those videos came from.
+- Train roles only (up to 6). Order: most front raise chapter time, then front raise named in title or description, then hash order
+  (salt `new_classes_v1_round3_train`). Roles are fixed from listings before any footage is seen. A video rejected at screening is
+  replaced by the next one in the same order.
+- Test side needs nothing for front raise (4.9 minutes in 4 videos, over the 3 minutes / 2 videos condition). The round 2 lock is unchanged;
+  no new test videos are added.
+- Stop rule: once training minutes reach 30 (the target) or six videos have been labeled, collection stops. If front raise is still under 20
+  after those videos, it stays dropped from this run and is reported as such.
