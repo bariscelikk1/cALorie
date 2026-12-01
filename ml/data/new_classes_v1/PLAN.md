@@ -171,3 +171,46 @@ only 1.7 and 2.5 minutes over the floor and well under the 30-minute target, so 
 plus round 2 `LOCK_round2.json`) are unchanged and no test video has been scored. No model has been trained.
 Not decided yet: the exact rule for the 16-class training run. Rule A above is written for this case (both classes judged), but it needs the
 user's go-ahead, and anything changed has to be written before any model is trained.
+
+## 16-class training rule (written 2026-12-02 after round 3, before any model is trained; final once the user approves it)
+
+This section applies rule A to the data we now have. It replaces nothing in rules A and B except where it says so. If the user changes
+anything below, the change is written here before any training starts. No 16-class model exists and no new test video has been scored.
+
+**Test set (locked, unchanged).** Six videos: `LMtyf0D_W7Q`, `ZK8gKAhHATg`, `ksIWhKkyZBM` (`LOCK.json`) and `R_FZKjzd3_E`, `VpJuGZ_9D78`,
+`aNOrjEiYuKU` (`LOCK_round2.json`). Front raise has 4.9 test minutes in 4 videos and rear delt fly 6.1 in 5, so both classes can be judged.
+The three round 1 test videos were scored once before (rule B, final model v2, old decoder against Viterbi); nothing was tuned from that.
+Each test video is scored once for this rule.
+
+**Training data.** The exact 32 long videos final model v2 trained on, plus the 20 training videos of this plan (roles in `roles.csv`:
+8 from round 1, 8 from round 2, 4 from round 3), plus the same short-clip pool and RepCount cap as Notebook 47. Left out on purpose to keep the
+change small: the 6 round-2 test videos of the v2 test, and the 4 round 3 training videos of the old Notebook 48 (not in v2). Fine labels in
+`finalize_new_classes_v1_round2.py` (`CLASSES`) become `front_raise` and `rear_delt_fly` in every training video, old and new; every other
+fine label keeps its existing class or `unknown`. Combined, pulsed, held, cross-body, twisting, plank and floor movements stay `unknown`.
+
+**Models.** Candidate: Notebook 47's recipe with 16 exercise classes for the classifier (the gates stay two-class), seeds 42, 137, 2026,
+seed medians. Nothing else in the recipe changes: same windows, features, class weights, gate fusion (mean of three streams), long-video
+gate share 25%, epochs 40, patience 8. Notebook 51 is built from Notebook 47 by a script that changes only the class list, the label
+mapping and the video lists, and is pinned to a pushed commit with checksums.
+Control: final model v2 (as in rule A). Matched control, reported but not judged: the same recipe with 15 classes on the same 52 videos
+(new classes as `unknown`), run only if the candidate passes rule A, to show how much of any change comes from the extra videos.
+
+**Decoder (amendment to rule A).** Rule A says "smoothed, old decoder". The web page now uses the Viterbi decoder, so the judged scores use
+Viterbi with the frozen settings (switch cost 8, extra entry cost 3), extended to 17 states for the candidate. The old decoder is reported
+next to it, not judged. No decoder setting is chosen from this test.
+
+**Pass rule (rule A, unchanged wording, on the six test videos; all must hold).**
+1. Each judged new class (front raise, rear delt fly): time recall at least 50%.
+2. Each judged new class: precision at least 50%.
+3. Macro F1 over the original 15 labels (new classes counted as `unknown` in truth and prediction) not more than 2 points below v2.
+4. Mean recall of tricep_extension, lateral_raise, bicep_curl, dumbbell_row, shoulder_press, bench_press not more than 3 points below v2.
+5. Rest/transition time called `unknown` not more than 5 points worse than v2.
+A class that fails 1 or 2 stays out and is reported as such; if only one class passes, that is reported, and adding it alone needs the user's decision.
+Per-class and per-video results are reported with video counts. A video-level bootstrap interval is reported, not judged.
+
+**What this cannot show.** The test side has under 5 and 7 minutes of the new classes, the labels are one pass by Claude from stills and not
+reviewed by a person, and the training side is only 1.7 and 2.5 minutes over the floor, so a pass would be weak evidence and a fail would
+not prove the classes are impossible with more data. A pass does not change the web page or the presented model; that is the user's decision.
+
+**Before handoff.** Run `ml/scripts/audit_timeline_annotations.py` on the new annotation folder and report the result; build Notebook 51
+and check it with a dry run on CPU; push the commit it pins; give a direct Colab link. The T4 run takes about as long as Notebook 47's three seeds.
