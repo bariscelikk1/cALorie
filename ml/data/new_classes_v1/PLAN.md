@@ -221,3 +221,9 @@ and check it with a dry run on CPU; push the commit it pins; give a direct Colab
   are unchanged. One affected file is a locked test video, `aNOrjEiYuKU` (old SHA-256 `cdf108ff...4e06d1`); `LOCK_round2.json` was rebuilt for it before any
   model was trained or any test video was scored. Round 1's `LOCK.json` files were not touched (checked). Audit now: 0 errors, 715 warnings
   (all "boundary precision is coarse", which is true and is listed in the cautions above).
+
+- 2026-12-02 Notebook 51 built (`ml/scripts/build_notebook51.py` -> `ml/notebooks/51_new_classes_16.ipynb`), forked from Notebook 47 with only the changes the
+  16-class rule lists. Local dry run (CALORIE_DRY_RUN=1, one epoch, Mac GPU): finished without errors; the notebook's own checks passed (test lock for 6 videos,
+  scorer equal to `score_long_video_test_v1.predict`, v2 on the three round-1 test videos equal to the stored rule B score 0.2783). 52 training videos, 6 test videos;
+  test minutes front raise 4.9 and rear delt fly 6.1, as counted. The dry-run scores are not a result. Not yet run on a T4; inputs are pinned to commit
+  `0409df22` and become valid once that commit is pushed.
