@@ -100,3 +100,11 @@ need a new locked test before any change to the web page. The video-bootstrap in
 36.6% -> 42.1%, better in 32% of videos. Only the rest-time rule held. It never predicted jumping jack, lat pulldown, or pull-up
 correctly (each has about 5 minutes or less, in 2 to 4 videos), and several larger classes also fell. Likely too little data to
 train a second model, but that was not tested. No settings were retried. Viterbi stays.
+
+### E6 progress note (2026-12-02): three of five folds
+Notebook 50 folds 0-2 arrived intact (checksums, held-out lists and fold ids verified); folds 3 and 4 were still to run. The scorer
+`ml/scripts/score_nb50_vs_nb49.py` applies the five E6 criteria above unchanged and labels any run with fewer than 44 videos
+`partial_not_a_verdict`. A partial read on the 27 videos of folds 0-2 (informational only, not a result, rule not changed):
+Macro F1 wide 44.9% against small 45.0% (-0.1 points, 95% video interval -4.5 to +5.8); exercise called unknown 39.9% against 48.3%;
+weak-class recall 51.5% against 47.1%; wide better in 63% of videos; the gain is mostly fold 0 (+10.6), folds 1 and 2 are near zero.
+Criterion 1 (at least +2 points) is not met on these 27 videos. The verdict is given only when all five folds are scored.
