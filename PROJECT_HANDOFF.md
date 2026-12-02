@@ -1453,3 +1453,9 @@ not reviewed by a person). Training minutes: front_raise 19.0 (floor 20, dropped
 
 Four usable videos added. Training minutes: front_raise 21.7, rear_delt_fly 22.5; both over the 20-minute floor and both judgeable on the
 locked test videos. Nothing trained or scored; labels by Claude, not reviewed by a person. Details in `ml/data/new_classes_v1/PLAN.md`.
+
+## 2026-12-02: Notebook 51 pushed (16-class candidate vs v2)
+
+Notebook 51 (`ml/notebooks/51_new_classes_16.ipynb`, built by `ml/scripts/build_notebook51.py`) is on GitHub in commit 129b276; its 187 inputs are pinned to
+commit 0409df2 (all present there with matching sizes; the 79 small ones were also hash-checked after download). Local dry run passed. Not yet run on a T4.
+Rule: `ml/data/new_classes_v1/PLAN.md`, "16-class training rule". Colab link: https://colab.research.google.com/github/bariscelikk1/cALorie/blob/129b276a9a9a12015ac46891da5f15afca2e6504/ml/notebooks/51_new_classes_16.ipynb
