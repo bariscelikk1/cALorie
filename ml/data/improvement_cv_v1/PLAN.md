@@ -108,3 +108,11 @@ Notebook 50 folds 0-2 arrived intact (checksums, held-out lists and fold ids ver
 Macro F1 wide 44.9% against small 45.0% (-0.1 points, 95% video interval -4.5 to +5.8); exercise called unknown 39.9% against 48.3%;
 weak-class recall 51.5% against 47.1%; wide better in 63% of videos; the gain is mostly fold 0 (+10.6), folds 1 and 2 are near zero.
 Criterion 1 (at least +2 points) is not met on these 27 videos. The verdict is given only when all five folds are scored.
+
+### E6 result (2026-12-04): FAIL, keep the small model
+All five Notebook 50 folds (44 videos) scored by `ml/scripts/score_nb50_vs_nb49.py` (seed 42, old decoder, rule unchanged);
+`ml/artifacts/improvement_cv_v1/nb50_wide/` (five ZIPs, SHA256SUMS.txt, e6_verdict/verdict.json). Wide against small: Macro F1
+54.2% against 53.1% (+1.05 points, needed +2; 95% video interval -2.2 to +4.4, reported only); weak-class recall 53.9% against 45.8%;
+exercise called unknown 36.7% against 46.3%; rest called unknown 80.8% against 85.0%; wide better in 68% of videos. Four of five
+criteria hold, criterion 1 does not. Per-fold Macro F1 gain: +10.6, -2.1, -0.1, 0.0, +5.9. The small TCN stays; the web page and
+the final model do not change. The wide TCN gave no reliable gain at this data size.

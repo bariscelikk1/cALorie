@@ -1,0 +1,47 @@
+{
+  "rule": "E6 (ml/data/improvement_cv_v1/PLAN.md)",
+  "folds_present": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "videos": 44,
+  "complete": true,
+  "verdict": "keep_small_model",
+  "criteria": {
+    "macro_f1_gain_at_least_2pp": false,
+    "weak_class_recall_not_worse_than_3pp": true,
+    "exercise_called_unknown_not_worse_than_3pp": true,
+    "rest_called_unknown_not_worse_than_5pp": true,
+    "better_in_at_least_60pct_of_videos": true
+  },
+  "win_rate": 0.6818181818181818,
+  "nb49_small": {
+    "macro_f1": 0.5311551974293286,
+    "accuracy": 0.7126182794241249,
+    "supported_called_unknown": 0.46348851118013623,
+    "downtime_called_unknown": 0.8497372616165791,
+    "weak_recall": 0.45757278763914866
+  },
+  "nb50_wide": {
+    "macro_f1": 0.5416857307567756,
+    "accuracy": 0.7091817368435323,
+    "supported_called_unknown": 0.36743001562711014,
+    "downtime_called_unknown": 0.8082698628249788,
+    "weak_recall": 0.5394010190945863
+  },
+  "macro_f1_gain": 0.010530533327447023,
+  "macro_f1_gain_bootstrap_95ci_reported_only": [
+    -0.022299904264041295,
+    0.043534295765839046
+  ],
+  "per_fold_macro_f1_gain": {
+    "0": 0.10610212742596747,
+    "1": -0.021254144275467568,
+    "2": -0.0005375975799696286,
+    "3": 4.5536894766051716e-07,
+    "4": 0.05904230162151036
+  }
+}
