@@ -1,0 +1,11 @@
+{
+  "locked_on": "2026-12-04",
+  "status": "locked_test_set",
+  "rules": "Never train, calibrate, choose thresholds or decoders, or relabel from predictions. One test video: any score is informational only.",
+  "annotations": {
+    "eIRLK_KdzTg.csv": "b7f83c896362a7bc9f7d55b4d20008b2dd617c7dbc68a6cf52a8842235dfc6f1"
+  },
+  "evidence": {
+    "eIRLK_KdzTg": "0f4785e7187213374127db4722e920cd264857bac2739c263038563959cdd645"
+  }
+}

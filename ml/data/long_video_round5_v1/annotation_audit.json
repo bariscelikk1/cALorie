@@ -1,0 +1,68 @@
+{
+  "files": 2,
+  "rows": 36,
+  "errors": 0,
+  "warnings": 36,
+  "results": [
+    {
+      "file": "data/long_video_round5_v1/annotations/eIRLK_KdzTg.csv",
+      "rows": 14,
+      "duration_s": 2584.7,
+      "labels": {
+        "pull_up": 6,
+        "unknown": 8
+      },
+      "errors": [],
+      "warnings": [
+        "eIRLK_KdzTg.csv:2: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:3: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:4: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:5: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:6: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:7: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:8: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:9: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:10: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:11: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:12: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:13: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:14: boundary precision is coarse (10s)",
+        "eIRLK_KdzTg.csv:15: boundary precision is coarse (10s)"
+      ]
+    },
+    {
+      "file": "data/long_video_round5_v1/annotations/e_qAb9j-Ws0.csv",
+      "rows": 22,
+      "duration_s": 798.1,
+      "labels": {
+        "pull_up": 4,
+        "unknown": 18
+      },
+      "errors": [],
+      "warnings": [
+        "e_qAb9j-Ws0.csv:2: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:3: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:4: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:5: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:6: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:7: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:8: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:9: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:10: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:11: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:12: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:13: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:14: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:15: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:16: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:17: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:18: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:19: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:20: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:21: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:22: boundary precision is coarse (10s)",
+        "e_qAb9j-Ws0.csv:23: boundary precision is coarse (10s)"
+      ]
+    }
+  ]
+}

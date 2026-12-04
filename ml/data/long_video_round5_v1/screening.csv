@@ -1,0 +1,11 @@
+video_id,verdict,reason,screened_by,screened_on
+5s4ooTWKYnU,reject,"edited vlog: close-up crops, camera cuts and talking to camera between sets; the performer is mostly not fully in frame, so pose is unusable; test slot for group L passes to the next in rank order",claude_visual_screen_1_per_10s,2026-12-04
+4vtsbe3nM6I,reject,"lecture: a man talking to the camera in front of a bookshelf, no exercise performed; replaced in group L by the next in rank order",claude_visual_screen_1_per_10s,2026-12-04
+VmpOo4lcExk,reject,"edited instructional video: two men talking and demonstrating, camera cuts between talk and short demos; not a continuous single-performer set",claude_visual_screen_1_per_10s,2026-12-04
+IJGqN-u4FDM,reject,"tutorial: one man standing and explaining on a fixed camera, only brief demonstrations; almost no continuous pull-up work to label; replaced in group P by the next in rank order",claude_visual_screen_1_per_10s,2026-12-04
+jdqrkOvKPEg,reject,"product comparison review of pull-up bars: edited cuts, tables, talking; no continuous exercise to label",claude_visual_screen_1_per_10s,2026-12-04
+xWs67ToUgjA,reject,"edited instructional video: coach talking between demos with camera cuts and cropped close-ups; not a continuous follow-along set",claude_visual_screen_1_per_10s,2026-12-04
+McaFejT1DOk,reject,"edited gym demo with preview montage, camera cuts and close-ups of the back; performer mostly not fully in frame, so pose is unusable",claude_visual_screen_1_per_10s,2026-12-04
+UEdbyjjzEAc,reject,"talking-head video at a desk with stock exercise clips; the performer does not exercise",claude_visual_screen_1_per_10s,2026-12-04
+8Y6yMTh1lD4,reject,"edited video: coach talking to camera in close-up with cuts and other people in the background; not a continuous single-performer set",claude_visual_screen_1_per_10s,2026-12-04
+Hyrk8sSHTkk,reject,"edited instructional video: coach talking in several locations with camera cuts; only short demo clips",claude_visual_screen_1_per_10s,2026-12-04

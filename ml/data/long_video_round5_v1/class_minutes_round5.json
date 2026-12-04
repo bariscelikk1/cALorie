@@ -1,0 +1,26 @@
+{
+  "pull_up": {
+    "train": {
+      "minutes": 2.5,
+      "videos": 1
+    },
+    "test": {
+      "minutes": 28.9,
+      "videos": 1
+    }
+  },
+  "unknown": {
+    "train": {
+      "minutes": 4.1,
+      "videos": 1
+    },
+    "test": {
+      "minutes": 0.0,
+      "videos": 0
+    }
+  },
+  "_video_minutes": {
+    "test": 43.1,
+    "train": 13.3
+  }
+}
