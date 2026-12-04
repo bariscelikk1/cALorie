@@ -1,3 +1,8 @@
 video_id,verdict,reason,screened_by,screened_on
 fR4him_I2VY,reject,"no real performer (animated mannequin on white background; Fitness Peakness); replaced by rank 13",claude_visual_screen_1_per_10s,2026-12-04
 qBYtyCkBxYs,reject,"no real performer (3D-rendered avatar in a virtual gym; Skylarfit); replaced by rank 14",claude_visual_screen_1_per_10s,2026-12-04
+IIu8hpdmftw,reject,"several people exercising together in a gym class (instructor plus two or more performers); replaced by rank 15",claude_visual_screen_1_per_10s,2026-12-04
+Jv400Qw2N1g,reject,"rapid circuit: exercise changes every 10-20 s (jump pull-ups, shoulder press, lateral raise, push-ups mixed); cannot be labeled reliably from 2-s stills; replaced by rank 16 and 17",claude_visual_screen_1_per_10s,2026-12-04
+rsVQwbsM2uY,reject,"two performers exercising together the whole video (two women by a lake); not one performer",claude_visual_screen_1_per_10s,2026-12-04
+PK2gK09aN_k,reject,"mixed bodyweight HIIT with no on-screen names or timers; moves change every 30-40 s and cannot be told apart reliably from 2-s stills (not labeled rather than guessed)",claude_visual_screen_1_per_10s,2026-12-04
+enS__LjBHSk,reject,"three people at an outdoor park together (group session); not one performer",claude_visual_screen_1_per_10s,2026-12-04

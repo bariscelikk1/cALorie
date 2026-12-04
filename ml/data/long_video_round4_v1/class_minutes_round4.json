@@ -1,0 +1,76 @@
+{
+  "jumping_jack": {
+    "train": {
+      "minutes": 4.7,
+      "videos": 2
+    },
+    "test": {
+      "minutes": 4.1,
+      "videos": 2
+    }
+  },
+  "lunge": {
+    "train": {
+      "minutes": 2.0,
+      "videos": 2
+    },
+    "test": {
+      "minutes": 1.3,
+      "videos": 1
+    }
+  },
+  "pull_up": {
+    "train": {
+      "minutes": 8.6,
+      "videos": 3
+    },
+    "test": {
+      "minutes": 0.0,
+      "videos": 0
+    }
+  },
+  "push_up": {
+    "train": {
+      "minutes": 17.4,
+      "videos": 6
+    },
+    "test": {
+      "minutes": 3.5,
+      "videos": 2
+    }
+  },
+  "sit_up": {
+    "train": {
+      "minutes": 10.5,
+      "videos": 3
+    },
+    "test": {
+      "minutes": 1.3,
+      "videos": 1
+    }
+  },
+  "squat": {
+    "train": {
+      "minutes": 28.6,
+      "videos": 7
+    },
+    "test": {
+      "minutes": 6.8,
+      "videos": 2
+    }
+  },
+  "unknown": {
+    "train": {
+      "minutes": 57.7,
+      "videos": 5
+    },
+    "test": {
+      "minutes": 20.1,
+      "videos": 2
+    }
+  },
+  "_video_minutes": {
+    "test": 55.7,
+    "train": 220.7
+  }
+}
