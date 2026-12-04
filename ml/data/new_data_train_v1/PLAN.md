@@ -25,3 +25,10 @@ Pass rule (all must hold, pooled over the 3 test videos, Viterbi):
 Limits known beforehand: three test videos and one performer for pull-ups give a wide interval (video bootstrap reported, not judged); a pass cannot promote
 anything: only a decision by the user, and a new larger locked test, can change the web page or the final model. Labels are one pass by Claude from
 stills and were not reviewed by a person. Lat pulldown has no data and is not judged.
+
+## Build log (2026-12-04)
+
+Notebook 52 (`ml/notebooks/52_new_data_round45.ipynb`, built by `ml/scripts/build_notebook52.py`) is pinned to inputs commit `b77a8a7` (120 inputs repinned, 38 added;
+the builder recomputes every checksum from the working tree). Local dry run (one epoch, one seed, subsamples) passed: test lock verified for the 3 videos, control parity
+with `lvscore.predict` passed, 41 training videos, every judged class has at least 3 test minutes (squat 6.8, push-up 3.6, jumping jack 4.1, pull-up 28.9). The dry run is
+machinery only and says nothing about the result. The real run (three seeds, Colab T4) has not been done.
